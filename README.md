@@ -1,3 +1,22 @@
-# Graphic-Python
+# Turtle drawings in Python
 
-This project demonstrates the creation of various graphical shapes and visual elements using Python's graphics programming capabilities. It serves as a practical exploration of computer graphics fundamentals and shape manipulation techniques.
+Four short Python scripts, each one drawing a picture with the `turtle` module.
+
+| File | Draws |
+| --- | --- |
+| `jerry.py` | Jerry |
+| `tom.py` | Tom |
+| `tree.py` | A tree |
+| `palestine.py` | The Palestinian flag |
+
+## Run
+
+```bash
+python3 jerry.py
+```
+
+A window opens and the drawing is drawn step by step. Close the window to exit. Only the standard library is needed (`turtle` ships with Python).
+
+## What it demonstrates
+
+Moving from a picture to a sequence of turtle commands: coordinates, headings, fills and loops.
